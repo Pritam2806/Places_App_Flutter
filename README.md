@@ -1,16 +1,75 @@
-# places_app
+# Places App Using Flutter
 
-A new Flutter project.
+A beautifully designed Flutter app that allows users to save and manage their favorite places with location-based features and an intuitive UI.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+* **Add Favourite Places** - 
+  Users can store their favorite locations easily.
 
-A few resources to get you started if this is your first Flutter project:
+* **Google Maps Integration** - 
+  Select a location directly from the map.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* **Get Current Location** -
+  Automatically fetch the user's current location using GPS.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* **Edit Locations** - 
+  Modify saved places anytime.
+
+* **Navigation Support** - 
+  Smooth navigation between different screens.
+
+* **List Tile Display**
+  All saved places are shown in a clean list format.
+
+* **Profile UI** - 
+  Includes a modern UI with a **CircularAvatar** for user profile.
+
+* **Static Map Preview** - 
+  Displays selected location as a map image preview.
+
+* **Fast & Responsive UI** - 
+  Built using Flutter for smooth performance.
+
+---
+
+## Tech Stack
+
+* **Flutter (Dart)**
+* **Google Maps API**
+* **Location Package**
+* **HTTP Requests**
+* **Stateful Widgets**
+
+---
+
+## ⚠️ Disclaimer
+
+> **"API Key Not Included"** <br>
+> This project does **not include a Google Maps API key** due to unavailability of debit/credit card required for enabling Google Cloud billing.
+
+To run this project successfully:
+
+* You must generate your own API key from Google Cloud Console
+* Enable required APIs:
+
+  * Maps SDK for Android
+  * Geocoding API
+  * Static Maps API
+
+---
+
+## Future Improvements
+
+* Secure API key handling.
+* Cloud sync (Firebase).
+* Light mode support.
+
+---
+
+## Author
+
+**Pritam Singh**
+
+---
+
